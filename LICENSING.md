@@ -4,7 +4,7 @@ Terms are component-specific. A public link is not a grant of rights to other ma
 
 | Component | Status / source |
 |---|---|
-| Patchward Lite | Apache-2.0 planned for standalone release; consult the actual released license when available. No grant by this page. |
+| Patchward Lite | Apache License 2.0 for the source and documentation in its repository; see the actual [Lite LICENSE](https://github.com/patchward/lite/blob/main/LICENSE) and [NOTICE](https://github.com/patchward/lite/blob/main/NOTICE). |
 | patchward-check | MIT for code and documentation, [license](https://github.com/kolesnikov-arch/patchward/blob/44f45731603bebfd4d07a222e17a9b9af1d0059e/check/LICENSE). |
 | fa-patchward | MIT for listed Python source, adapters and tests; CC BY-NC 4.0 for prose/documentation and published results, [component license](https://github.com/kolesnikov-arch/patchward/blob/44f45731603bebfd4d07a222e17a9b9af1d0059e/self-check/LICENSE). |
 | Historical research repository | Concept, prose, data and results are CC BY-NC 4.0; separately noticed source code is MIT. See [root license](https://github.com/kolesnikov-arch/patchward/blob/44f45731603bebfd4d07a222e17a9b9af1d0059e/LICENSE), subject to component and third-party terms. |
