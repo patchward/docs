@@ -2,14 +2,14 @@
 
 Direction, not a delivery calendar or guarantee.
 
-## Now — PLANNED
-Prepare the initial standalone Lite release and the organization documentation. Publication depends on rights, release verification and claims review.
+## Now — AVAILABLE
+Maintain the Patchward Lite 0.1.0 standalone source release and the organization documentation. Keep claims, licensing boundaries and supported environments aligned with actual qualification evidence.
 
 ## Next — PLANNED, conditional
-After Lite release, independently qualify a complete live-agent benchmark workflow before considering a separate home for fa-patchward. Any migration of Measure or Check requires post-Lite qualification, provenance/license review and separate admission; no migration is promised.
+Independently qualify any additional measurement workflow before considering a separate public home for fa-patchward or other Measure-layer tooling. Any migration of Measure or Check requires provenance/license review and separate admission; no migration is promised.
 
 ## Later — PROPOSED
-Only after Lite release, consider a small synthetic conformance pilot if it answers a distinct question. Conformance is not a new benchmark product or proof of representative failure rates.
+Consider small synthetic conformance exercises only where they answer a distinct question. Conformance is not a representative benchmark, product-performance claim or proof of real-world failure rates.
 
 ## Principles
-Preserve historical research provenance; keep public tools narrowly scoped; publish limitations alongside observations; keep commercial implementation separate. No dates, new repository commitments, model support promises or performance guarantees.
+Preserve historical research provenance; keep public tools narrowly scoped; publish limitations alongside observations; keep commercial implementation separate. No dates, model-support promises or performance guarantees.
