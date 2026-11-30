@@ -44,7 +44,7 @@ Start with a free 15–20 minute fit conversation about your workflow and one ad
 
 **Dmitriy Kolesnikov — Solution & Enterprise Architect | AI Coding Evaluation**
 
-- LinkedIn: [dmitriykolesnikov](https://www.linkedin.com/in/dmitriykolesnikov/) — message **AUDIT**.
+- LinkedIn: [dmitriy-kolesnikov-631b67169](https://www.linkedin.com/in/dmitriy-kolesnikov-631b67169/) — message **AUDIT**.
 - Email: [kolesnikov.arch@gmail.com](mailto:kolesnikov.arch@gmail.com?subject=AI%20Coding%20Delivery%20Audit).
 - Public research: [Independent Verification as a Measurable Property of AI Coding Pipelines](https://doi.org/10.5281/zenodo.21721311) and [research evidence and limitations](RESEARCH.md).
 
